@@ -1,1 +1,1 @@
-Welcome to the redirector wiki!
+Welcome to the Redirector wiki!
